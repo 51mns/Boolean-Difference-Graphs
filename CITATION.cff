@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this note under the name AIMath Project."
+title: "Extremal Generator Rigidity for Boolean Difference Graphs"
+authors:
+  - name: "AIMath Project"
+abstract: >-
+  A general proof classifying the independent integer move systems attaining
+  maximum component diameter in a Boolean difference graph, with the exact
+  count on fixed labeled coordinates. This AI-assisted research note has not
+  undergone external peer review.
+preferred-citation:
+  type: manuscript
+  title: "Extremal Generator Rigidity for Boolean Difference Graphs"
+  authors:
+    - name: "AIMath Project"
